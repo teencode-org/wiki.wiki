@@ -31,10 +31,6 @@ Teencode is a movement whose vision is the widespread adoption of Programming in
 
 **Actions flow charts** =>
 
-User clicks on curriculum on home page > curriculum page
-
-User clicks on single curriculum > Curriculum page with details
-
 **System architecture overview =>**
 
 **UML Diagram =>**
