@@ -41,7 +41,7 @@ User clicks on single curriculum > Curriculum page with details
 
 |# | Title | User Story | Details | Notes |
 |---|---|---|----| --- |
-|1. |User  visit the ‘/curriculum’ route and view an empty page. | As a user, I can visit the ‘/curriculum’ route and view an empty page.| * Clicking the the curriculum link on homepage takes user to an empty page showing only teencode header and footer| |
+|1. |User  visit the ‘/curriculum’ route and view an empty page. | As a user, I can visit the ‘/curriculum’ route and view an empty page.| <ul><li>Clicking the the curriculum link on homepage takes user to an empty page showing only teencode header and footer</li></ul>| |
 |2. |User can visit the curriculum page and view a static page showing dummy curriculum | As an user, when I visit the ‘/curriculum’ route then I should see view a static page showing dummy curriculum | When the curriculum page is displayed, a user can still click on on of the curriculum topics listed (the regular link effects still work), but the link takes the user nowhere | |
 |3. |User can visit the `/curriculum` page and view a dynamic page showing the curriculum as updated from the backend. | As a user, when I visit the ‘/curriculum’ route, then I should see a page showing the curriculum as represented on the backend. | <ul><li>User can see the curriculum as appears in the database</li></li>. |Backend is ready to receive curriculum requests. |
 |4. | Admin can log into rails app | As an admin, I can log in and out of a full-stack rails app | <ul><li>Full stack rails app is setup.</li><li>Admin can log into rails app</li><li>Admin can log out of rails app</li> </ul>| Discuss with TTL and Senior Engineer the best way to go about this.|
