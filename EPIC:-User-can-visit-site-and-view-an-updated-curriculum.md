@@ -5,6 +5,7 @@
 |--------------|------------------|
 |Document Status | Draft |
 |Document owner | Innocent Amadi |
+|Primary stakeholder | Ruth Ogendi (for the curriculum team) |
 |Designer | Unassigned |
 |Developers | Sofien, Chineze, Rolake, TJ |
 |Senior Engineer | |
