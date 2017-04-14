@@ -1,4 +1,4 @@
-## 3rd Feb - 19th Feb
+## 18th April - 25th April 2017
 
 
 |Target Release| Incremental demos|
