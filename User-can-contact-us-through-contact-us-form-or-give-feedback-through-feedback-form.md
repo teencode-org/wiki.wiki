@@ -31,6 +31,8 @@ Teencode is a movement whose vision is the widespread adoption of Programming in
 
 **Link to Mockups** => [Google drive](https://drive.google.com/drive/u/0/folders/0B8iGR6d1tMTCSmZQOGJZbEw0RVE)
 
+**Flowchart** => [Contact/feedback flow](https://drive.google.com/a/andela.com/file/d/0B8iGR6d1tMTCUExIZ1NPMXZIZlE/view?usp=sharing)
+
 |# | Title | User Story | Details | Notes |
 |---|---|---|----| --- |
 |1. |User  visit the homepage and click on ‘/contact us’ on the homepage. | As a user, I can visit the homepage route and view an empty page.| <ul><li>'Contact us' navbar link look identical to other links </li></ul>| |
