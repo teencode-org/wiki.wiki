@@ -29,13 +29,7 @@ Teencode is a movement whose vision is the widespread adoption of Programming in
 
 ## Requirements
 
-**Link to Mockups** => [Google drive](https://drive.google.com/drive/u/0/folders/0B8iGR6d1tMTCa01va2wzblVhZ28)
-
-**Actions flow charts** =>
-
-**System architecture overview =>**
-
-**UML Diagram =>**
+**Link to Assets** => [Google drive](https://drive.google.com/drive/u/0/folders/0B8iGR6d1tMTCa01va2wzblVhZ28)
 
 |# | Title | User Story | Details | Notes |
 |---|---|---|----| --- |
@@ -51,10 +45,18 @@ Teencode is a movement whose vision is the widespread adoption of Programming in
 
 ## Mockups
 
-###`/blog` - Desktop view
+### `/blog` - Desktop view
 
 ![](https://lh3.googleusercontent.com/Np3zxaPshp3uCG8nTVQo6weqyjRkFj-hdu4M3K-eZIK-n3v5eke9cluHMkOx4XVG04UvVQURU--cSfs=w2338-h1674-rw)
 
-###`/blog` - Mobile view
+### `/blog` - Mobile view
 
 ![](https://lh3.googleusercontent.com/jeLg4_b4GkA1SpIAEvNROLuXq61DrLyotuU24ARcKHPXe4IfObjuv_H6WGo74c_N4wAMVnxIauWn1G0=w2572-h4118-rw)
+
+### `/blog/:id` - Desktop view
+
+![](https://lh6.googleusercontent.com/Ap7bY3FLxf4Xasyj_fmpAPWOusKms692Fvl7LtnHLc85GKDD15nZShzLS6H_doiyQ-1uQXP9gg8IYO4=w1132-h1674-rw)
+
+### `/blog/:id` - Mobile view
+
+![](https://lh6.googleusercontent.com/mMNaT9nGvKh-YyZzkVAMMT2ZK54nFv6IZmeMnwsLBfz1jL9J9XapP2tzNSVqo0LLc7vMbR2GlKObTGg=w1132-h1674-rw)
