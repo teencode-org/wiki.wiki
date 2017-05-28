@@ -49,8 +49,12 @@ Teencode is a movement whose vision is the widespread adoption of Programming in
 |7. |User can visit the `/blog/:id` page and comment on a story with `Disqus`. | As a user, when I visit the ‘/blog/:id’ route, then I should see a comment section powered by `Disqus` that allows me add a comment. | <ul><li>User can add/edit or delete a comment</li><li>User can view comments on a story</li></ul>. |Backend is ready to respond with data on a single story. |
 |8. |User can visit the `/blog/:id` page and share a story on facebook or twitter. | As a user, when I visit the ‘/blog/:id’ route, then I should see a facebook and twitter icon that allows me share stories | <ul><li>Share icons should be placed as directed by mockup</li></ul>. |Backend is ready to respond with data on a single story. |
 
-### Mockups
+## Mockups
 
-'/blog' - Desktop view
+###`/blog` - Desktop view
 
 ![](https://lh3.googleusercontent.com/Np3zxaPshp3uCG8nTVQo6weqyjRkFj-hdu4M3K-eZIK-n3v5eke9cluHMkOx4XVG04UvVQURU--cSfs=w2338-h1674-rw)
+
+###`/blog` - Mobile view
+
+![](https://lh3.googleusercontent.com/jeLg4_b4GkA1SpIAEvNROLuXq61DrLyotuU24ARcKHPXe4IfObjuv_H6WGo74c_N4wAMVnxIauWn1G0=w2572-h4118-rw)
