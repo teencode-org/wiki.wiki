@@ -29,7 +29,7 @@ Teencode is a movement whose vision is the widespread adoption of Programming in
 
 ## Requirements
 
-**Link to Assets** => [Google drive](https://drive.google.com/drive/u/0/folders/0B8iGR6d1tMTCa01va2wzblVhZ28)
+**Link to Assets and Mockups** => [Google drive](https://drive.google.com/drive/u/0/folders/0B8iGR6d1tMTCa01va2wzblVhZ28)
 
 |# | Title | User Story | Details | Notes |
 |---|---|---|----| --- |
