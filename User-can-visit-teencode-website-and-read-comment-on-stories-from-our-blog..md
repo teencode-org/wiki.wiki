@@ -47,16 +47,16 @@ Teencode is a movement whose vision is the widespread adoption of Programming in
 
 ### `/blog` - Desktop view
 
-![](https://github.com/teencode-org/wiki/blob/master/images/Blog%20page%20-%20Desktop.png)
+![]https://github.com/teencode-org/wiki/blob/master/images/user-can-read-blog-stories-epic/Blog%20page%20-%20Desktop.png)
 
 ### `/blog` - Mobile view
 
-![](https://lh3.googleusercontent.com/jeLg4_b4GkA1SpIAEvNROLuXq61DrLyotuU24ARcKHPXe4IfObjuv_H6WGo74c_N4wAMVnxIauWn1G0=w2572-h4118-rw)
+![](https://github.com/teencode-org/wiki/blob/master/images/user-can-read-blog-stories-epic/Blog%20page%20-%20Mobile%20Portrait.png)
 
 ### `/blog/:id` - Desktop view
 
-![](https://lh6.googleusercontent.com/Ap7bY3FLxf4Xasyj_fmpAPWOusKms692Fvl7LtnHLc85GKDD15nZShzLS6H_doiyQ-1uQXP9gg8IYO4=w1132-h1674-rw)
+![](https://github.com/teencode-org/wiki/blob/master/images/user-can-read-blog-stories-epic/Blog%20story%20-%20Desktop.png)
 
 ### `/blog/:id` - Mobile view
 
-![](https://lh6.googleusercontent.com/mMNaT9nGvKh-YyZzkVAMMT2ZK54nFv6IZmeMnwsLBfz1jL9J9XapP2tzNSVqo0LLc7vMbR2GlKObTGg=w1132-h1674-rw)
+![](https://github.com/teencode-org/wiki/blob/master/images/user-can-read-blog-stories-epic/Blog%20story%20-%20mobile.png)
