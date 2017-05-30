@@ -47,7 +47,7 @@ Teencode is a movement whose vision is the widespread adoption of Programming in
 
 ### `/blog` - Desktop view
 
-![]https://github.com/teencode-org/wiki/blob/master/images/user-can-read-blog-stories-epic/Blog%20page%20-%20Desktop.png)
+![](https://github.com/teencode-org/wiki/blob/master/images/user-can-read-blog-stories-epic/Blog%20page%20-%20Desktop.png)
 
 ### `/blog` - Mobile view
 
