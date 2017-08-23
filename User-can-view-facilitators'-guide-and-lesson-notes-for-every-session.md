@@ -47,3 +47,14 @@ Teencode is a movement whose vision is the widespread adoption of Programming in
 |5. | Admin can CRUD lesson notes | As an Admin, I can CRUD lesson notes for every workshop. | <ul><li>Backend structure for response to lesson notes request should be defined on ticket.</li> <li>Admin can view curriculum content.</li></ul> | Discuss with TTL and Senior Engineer the best way to go about this. |
 |6. | User can click on “View facilitators’ guide” and be taken to a static page on ’curriculum/:id/lesson-notes’ | As an user, when I click on the the ‘View facilitators’ guide’ link on the curriculum page then I should see a static page that matches mockup. | <ul><li>Static page should match mockup.</li></ul> | |
 |7. | User can visit the `/curriculum/:id/lesson-notes`page and view a dynamic page showing the workshop as updated from the backend. | As a user, when I visit the ‘/curriculum/:id/lesson-notes’ route, then I should see a page showing the facilitators guide for the workshop having that :id | <ul><li>User can see the facilitators-guide for a  specific workshop.</li></ul> | Backend is ready to receive facilitators guide requests |
+
+
+## Mockups
+
+### `/curriculum/:id/lesson-notes` Lesson notes: Desktop
+
+![](https://github.com/teencode-org/wiki/blob/master/images/user-can-view-facilitator-guide-and-lesson-note/lesson%20notes%20desktop.png)
+
+### `/curriculum/:id/lesson-notes` Lesson notes: Mobile
+
+![](https://github.com/teencode-org/wiki/blob/master/images/user-can-view-facilitator-guide-and-lesson-note/lesson%20notes%20mobile.png)
