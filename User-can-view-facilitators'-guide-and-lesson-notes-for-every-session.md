@@ -1,4 +1,4 @@
-## 8th Aug - 22nd Aug
+## 22nd Aug - 29th Aug
 
 
 |Target Release| Incremental demos|
