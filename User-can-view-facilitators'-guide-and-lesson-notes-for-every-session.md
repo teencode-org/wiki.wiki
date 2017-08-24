@@ -7,7 +7,7 @@
 |Document owner | Innocent Amadi |
 |Primary stakeholder | Ruth Ogendi (for the curriculum team) |
 |Designer | Unassigned |
-|Developers | Sofien, Chineze, Azeez, Ezumezu, Mayowa |
+|Developers | Sofien, Rolake, Chineze, Azeez, Ezumezu, Mayowa |
 |Senior Engineer | |
 | Tech Team Lead | Sofien |
 
