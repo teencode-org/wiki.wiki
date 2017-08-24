@@ -53,6 +53,10 @@ Teencode is a movement whose vision is the widespread adoption of Programming in
 
 ## Mockups
 
+### `/curriculum` Lesson notes: Desktop
+
+![](https://github.com/teencode-org/wiki/blob/master/images/user-can-view-facilitator-guide-and-lesson-note/curriculum%20page%20with%20facilitator%20guide%20links.png)
+
 ### `/curriculum/:id/lesson-notes` Lesson notes: Desktop
 
 ![](https://github.com/teencode-org/wiki/blob/master/images/user-can-view-facilitator-guide-and-lesson-note/lesson%20notes%20desktop.png)
