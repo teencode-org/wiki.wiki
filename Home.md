@@ -4,14 +4,14 @@ This wiki holds all teencode Engineering epics
 
 [User can view facilitators' guide and lesson notes for every session]( https://github.com/teencode-org/wiki/wiki/User-can-view-facilitators'-guide-and-lesson-notes-for-every-session)
 
-Status: Not started
+Status: In progress
 
 
 ### EPIC 4
 
 [User can visit teencode website and read comment on stories from our blog](https://github.com/teencode-org/wiki/wiki/User-can-visit-teencode-website-and-read-comment-on-stories-from-our-blog)
 
-Status: In progress
+Status: Completed
 
 ### EPIC 3
 
