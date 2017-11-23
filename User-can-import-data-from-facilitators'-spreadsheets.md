@@ -4,12 +4,12 @@
 |Target Release| Incremental demos|
 |--------------|------------------|
 |Document Status | Draft |
-|Document owner | Innocent Amadi |
-|Primary stakeholder | Ruth Ogendi (for the curriculum team) |
+|Document owner | Chiemeka Alim |
+|Primary stakeholder |  |
 |Designer | Unassigned |
-|Developers | Sofien, Rolake, Chineze, Azeez, Ezumezu, Mayowa |
-|Senior Engineer | |
-| Tech Team Lead | Sofien |
+|Developers |  |
+|Senior Engineer |  |
+| Tech Team Lead |  |
 
 
 ## Goals
