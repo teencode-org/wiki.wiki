@@ -1,7 +1,7 @@
 This wiki holds all teencode Engineering epics
 
 ### EPIC 6
-[]()
+[User can import data from facilitators' spreadsheets](https://github.com/teencode-org/wiki/wiki/User-can-import-data-from-facilitators'-spreadsheets)
 
 Status: In Progress
 
