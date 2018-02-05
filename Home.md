@@ -1,5 +1,11 @@
 This wiki holds all teencode Engineering epics
 
+### EPIC 7
+[User can import data from form](https://github.com/teencode-org/wiki/wiki/User-can-import-data-from-form)
+
+Status: In Progress
+
+
 ### EPIC 6
 [User can import data from facilitators' spreadsheets](https://github.com/teencode-org/wiki/wiki/User-can-import-data-from-facilitators'-spreadsheets)
 
