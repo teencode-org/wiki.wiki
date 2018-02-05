@@ -1,5 +1,10 @@
 This wiki holds all teencode Engineering epics
 
+### EPIC 8
+[Data benefits User](https://github.com/teencode-org/wiki/wiki/Data-benefits-User)
+
+Status: In Progress
+
 ### EPIC 7
 [User can import data from form](https://github.com/teencode-org/wiki/wiki/User-can-import-data-from-form)
 
